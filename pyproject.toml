@@ -56,7 +56,7 @@ dev = [
     "pylint",
     "pytest-pylint",
     "ruff",
-    "tox",
+    "nox",
     ]
 
 [project.urls]
@@ -73,13 +73,13 @@ dev = [
 [build-system]
   requires = ["setuptools >= 77.0.3", "build"]
   build-backend = "setuptools.build_meta"
-  
+
 [tool.flake8]
 ignore = ["N803"]
 
 [tool.bandit]
 skips = ["B101"]
-exclude_dirs = [".tox",
+exclude_dirs = [".nox",
                 ".venv",
                 "dev",
                 "tests",
@@ -94,7 +94,7 @@ exclude_dirs = [".tox",
 
 [tool.pydocstyle]
 # negative look ahead Regex to match directories that should _NOT_ be included.
-match_dir = "^(?!(tests|env|venv|.tox|build|.devcontainer|dev|dist|.git|.spyproject|.vscode|codeql-custom-queries-python|doc)).*"
+match_dir = "^(?!(tests|env|venv|.nox|build|.devcontainer|dev|dist|.git|.spyproject|.vscode|codeql-custom-queries-python|doc)).*"
 
 
 [tool.black]
@@ -106,7 +106,7 @@ exclude = '''
   | _build
   | build
   | dist
-  | .tox
+  | .nox
 )/
 '''
 
@@ -122,7 +122,7 @@ extend-exclude = [
     ".vscode",
     "*tests/*",
     "dev/*",
-    ".tox/*"
+    ".nox/*"
 ]
 
 [tool.ruff.lint]
@@ -184,7 +184,8 @@ where = [
   "pyaqsapi.bybox",
 ]
 exclude = [
-  ".tox*",
+  ".nox*",
+  ".venv*",
   "tests*",
   "docs*",
 ]
@@ -227,7 +228,8 @@ ignore_paths = [
     ".mypy_cache",
     ".ruff_cache",
     ".spyproject",
-    ".tox",
+    ".nox",
+    ".venv",
     ".vscode",
     "codeql-custom-queries-python",
     "build",
@@ -263,7 +265,7 @@ ignore_names = [
     "aqs_*",
     "get_*",
 ]
-exclude = [".tox/", "build/", "dev/", "*tests*", "docs/conf.py", "whitelist.py"]
+exclude = [".nox/", ".venv/", "build/", "dev/", "*tests*", "docs/conf.py", "whitelist.py"]
 make_whitelist = false
 
 [dependency-groups]

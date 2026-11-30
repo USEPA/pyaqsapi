@@ -159,6 +159,7 @@ class AQSAPI_V2:
         Returns
         -------
         None
+
         """
     def _set_request_time(self, request_time: str) -> None:
         """Set the request time of the AQS DataMart API call.
@@ -222,6 +223,7 @@ class AQSAPI_V2:
         variables : dict
                             A python dictionary of containing key-value pairs of
                             variables to be sent to the AQS DataMart API.
+
         Returns
         -------
         Any
@@ -243,6 +245,7 @@ class AQSAPI_V2:
         -------
         AQSresult : Any
                 The API response object. If an error occurs the Response might not contain valid data.
+
         """
     @no_type_check
     @sleep_and_retry

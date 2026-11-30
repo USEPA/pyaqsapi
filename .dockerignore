@@ -1,5 +1,5 @@
 .git
-.tox
+.nox
 codeql-custom-queries-python
 dist
 __pycache__

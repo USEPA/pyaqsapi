@@ -10,7 +10,7 @@ inherits:
 ignore-paths:
   - docs
   - tests
-  - .tox
+  - .nox
   - dev
   - devcontainer
   - .github

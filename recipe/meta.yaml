@@ -7,12 +7,11 @@ package:
   version: {{ version }}
 
 source:
-  - path: .
-  
+  - path: ../pyaqsapi
   - url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyaqsapi-{{ version }}.tar.gz
     sha256: 9d3ae6cadf8332b0dee6314c0c52fb86d64dcb300300c439d4bebb0566a39344
 
-  
+
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
@@ -23,7 +22,7 @@ requirements:
   host:
     - python {{ python_min }}
     - setuptools >=77.0.3
-    - python-build
+    - conda-build
     - pip
   run:
     - python >={{ python_min }}

@@ -12,11 +12,7 @@ from certifi import where
 from pandas import DataFrame, concat
 from ratelimit import limits, sleep_and_retry
 from requests import Response, get
-from requests.exceptions import (
-    ConnectionError,
-    HTTPError,
-    Timeout,
-)  # noqa # pylint: disable=wrong-spelling-in-comment
+from requests.exceptions import ConnectionError, HTTPError, Timeout  # noqa # pylint: disable=wrong-spelling-in-comment
 
 AQS_user: str | None = None
 AQS_key: str | None = None

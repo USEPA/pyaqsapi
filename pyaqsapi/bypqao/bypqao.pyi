@@ -2,9 +2,9 @@
 
 from datetime import date
 from pandas import DataFrame as DataFrame
-from pyaqsapi.helperfunctions import AQSAPI_V2 as AQSAPI_V2
+from pyaqsapi import helperfunctions as helperfunctions
 
-def qa_flowrateaudit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_flowrateaudit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return Quality assurance flowrate audit data.
 
        Return quality assurance flow rate audit data aggregated by parameter code
@@ -35,7 +35,7 @@ def qa_flowrateaudit(parameter: str, bdate: date, edate: date, pqao_code: str, c
              returned. This is an optional variable which defaults
              to None.
     return_header : If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -56,11 +56,11 @@ def qa_flowrateaudit(parameter: str, bdate: date, edate: date, pqao_code: str, c
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): flow rate audit data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): flow rate audit data for the
     requested pqao_code.
 
     '''
-def qa_one_point_qc(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_one_point_qc(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return Quality assurance data - collocated assessment raw data.
 
        Returned data is aggregated by Primary Quality Assurance Organization (PQAO) code.
@@ -89,7 +89,7 @@ def qa_one_point_qc(parameter: str, bdate: date, edate: date, pqao_code: str, cb
              returned. This is an optional variable which defaults
              to None.
     return_header : If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -109,10 +109,10 @@ def qa_one_point_qc(parameter: str, bdate: date, edate: date, pqao_code: str, cb
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): one point qc data within a pqao
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): one point qc data within a pqao
 
     '''
-def qa_pep_audit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_pep_audit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table of Performance Evaluation Program (PEP) audit data.
 
        Returned data is aggregated by Primary Quality Assurance Organization (PQAO) code for the
@@ -142,7 +142,7 @@ def qa_pep_audit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdat
              returned. This is an optional variable which defaults
              to None.
     return_header : If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -162,11 +162,11 @@ def qa_pep_audit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdat
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance PEP audit data
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance PEP audit data
     for a Primary Quality Assurance Organization.
 
     '''
-def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table of blank quality assurance data.
 
     Blanks are unexposed sample collection devices (e.g., filters) that are transported with the
@@ -197,7 +197,7 @@ def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate:
              returned. This is an optional variable which defaults
              to None.
     return_header : If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -221,7 +221,7 @@ def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate:
     for monitors within a pqao.
 
     '''
-def qa_collocated_assessments(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_collocated_assessments(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table of collocated assessment data.
 
       Returned data is aggregated by matching input parameter, and Primary Quality Assurance
@@ -273,7 +273,7 @@ def qa_collocated_assessments(parameter: str, bdate: date, edate: date, pqao_cod
     for monitors within a pqao.
 
     '''
-def qa_flowrateverification(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_flowrateverification(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table containing flow rate Verification data.
 
       Returned data for a parametercode aggregated by matching input parameter, and Primary Quality Assurance
@@ -328,7 +328,7 @@ def qa_flowrateverification(parameter: str, bdate: date, edate: date, pqao_code:
     verification data for monitors within a pqao.
 
     '''
-def qa_annualperformanceeval(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_annualperformanceeval(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return quality assurance performance evaluation data.
 
       Returned data is aggregated by Primary Quality Assurance Organization (PQAO) for a parameter
@@ -384,7 +384,7 @@ def qa_annualperformanceeval(parameter: str, bdate: date, edate: date, pqao_code
     pqao_code requested for the time frame between bdate and edate.
 
     '''
-def qa_annualperformanceevaltransaction(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def qa_annualperformanceevaltransaction(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return AQS submissions transaction format (RD) of annual performance evaluation data (raw).
 
        Returned data includes data pairs for QA - aggregated by Primary Quality Assurance Organization (PQAO)

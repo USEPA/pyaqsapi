@@ -46,7 +46,7 @@ jobs:
       - name: build apidocs
         shell: micromamba-shell {0}
         run: |
-          tox -e docs
+          nox -s docs
 
       - name: Upload artifact
         if: ${{ env.ACT != 'true' }}

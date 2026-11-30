@@ -7,7 +7,7 @@
     "dev/**",
     "*tests/**",
     "**/test_*.py",
-    ".tox/*",
+    ".nox/*",
     "whitelist.py",
     "build",
     "dist",

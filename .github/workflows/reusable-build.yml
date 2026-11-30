@@ -50,4 +50,4 @@ jobs:
         env:
           AQSkey: ${{ secrets.AQSKEY }}
           AQSuser: ${{ secrets.AQSUSER }}
-        run: tox -r
+        run: nox --reuse-venv=no

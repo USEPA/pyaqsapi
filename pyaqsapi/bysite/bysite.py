@@ -4,8 +4,7 @@ from datetime import date
 
 from pandas import DataFrame
 
-import pyaqsapi.helperfunctions as helperfunctions
-from pyaqsapi.helperfunctions import AQSAPI_V2
+from pyaqsapi import helperfunctions as helperfunctions
 
 
 def monitors(
@@ -15,10 +14,8 @@ def monitors(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of monitors.
 
     Return a table of monitors and related metadata at sites
@@ -54,22 +51,9 @@ def monitors(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -95,7 +79,7 @@ def monitors(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): monitors from
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): monitors from
     the selected site.
 
     """
@@ -117,8 +101,6 @@ def monitors(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
         singlecall=True,
     )
 
@@ -135,10 +117,8 @@ def qa_flowrateaudit(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return Quality assurance flowrate audit data.
 
     Return a table containing flow rate audit data aggregated by
@@ -185,22 +165,9 @@ def qa_flowrateaudit(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -222,7 +189,7 @@ def qa_flowrateaudit(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): flow rate audit data
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): flow rate audit data
     for the requested sitenum, countycode and stateFIPS for the time
     period between bdate - edate.
 
@@ -241,8 +208,6 @@ def qa_flowrateaudit(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:
@@ -258,10 +223,8 @@ def qa_one_point_qc(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of one point QC raw data aggregated by parameter code, stateFIPS, countycode and site number.
 
     Notes
@@ -304,22 +267,9 @@ def qa_one_point_qc(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -341,7 +291,7 @@ def qa_one_point_qc(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): for the requested sitenum,
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): for the requested sitenum,
     countycode and stateFIPS for the time period between bdate - edate.
 
     """
@@ -359,8 +309,6 @@ def qa_one_point_qc(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:
@@ -380,7 +328,7 @@ def sampledata(
     cedate: date | None = None,
     duration: str | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return sample data where the data is aggregated at the site level.
 
     Notes
@@ -447,7 +395,7 @@ def sampledata(
                aqs_sampledurations() for a list of all available
                duration codes.
     return_header : bool, optional, default=False
-               If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+               If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -469,7 +417,7 @@ def sampledata(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): sample data aggregated at the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): sample data aggregated at the
     site level matching the input stateFIPS, countycode and sitenum
     for the time frame between bdate and edate.
 
@@ -509,7 +457,7 @@ def annualsummary(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a DataFrame of annual data aggregated at the site level.
 
     Annual summary contains a DataFrame matching the input parameter,
@@ -570,7 +518,7 @@ def annualsummary(
              returned. This is an optional variable which defaults
              to None.
     return_header : bool, optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -595,7 +543,7 @@ def annualsummary(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): annual summary data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): annual summary data for the
     sitenum, countycode and stateFIPS requested for the time frame between
     bdate and edate.
 
@@ -631,10 +579,8 @@ def qa_blanks(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of blank quality assurance data.
 
     Blanks are unexposed sample collection devices (e.g.,
@@ -682,21 +628,8 @@ def qa_blanks(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -718,7 +651,7 @@ def qa_blanks(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance blank
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance blank
     sample data for single monitoring site for the sitenum, countycode and
     stateFIPS requested for the time frame between bdate and edate.
 
@@ -737,8 +670,6 @@ def qa_blanks(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:
@@ -757,7 +688,7 @@ def dailysummary(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a DataFrame of daily data aggregated at the site level.
 
     Daily summary contains a DataFrame matching the input parameter, stateFIPS,
@@ -818,7 +749,7 @@ def dailysummary(
              returned. This is an optional variable which defaults
              to None.
     return_header : bool, optional, Default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -840,7 +771,7 @@ def dailysummary(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): daily summary data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): daily summary data for the
     sitenum, countycode and stateFIPS requested for the time frame between
     bdate and edate.
 
@@ -876,10 +807,8 @@ def qa_collocated_assessments(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of collocated assessment data.
 
     Returned data is aggregated by matching input parameter, stateFIPS, county_code, and sitenum provided for
@@ -925,21 +854,8 @@ def qa_collocated_assessments(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -970,7 +886,7 @@ def qa_collocated_assessments(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance collocated
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance collocated
     assessment data for monitors within a site.
 
     """
@@ -988,8 +904,6 @@ def qa_collocated_assessments(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:
@@ -1005,10 +919,8 @@ def qa_flowrateverification(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of containing flow rate verification data.
 
     Returned data is aggregated by matching input parameter, stateFIPS, county_code, and sitenum provided for
@@ -1054,21 +966,8 @@ def qa_flowrateverification(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date,optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool,optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -1091,7 +990,7 @@ def qa_flowrateverification(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance flow rate
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance flow rate
     verification data for monitors at a site.
 
     """
@@ -1129,7 +1028,7 @@ def transactionsample(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of transactionsample data in the AQS Submission Transaction Format (RD) sample (raw).
 
     Returned data is aggregated by site level in the AQS Submission Transaction Format (RD) sample (raw) and includes data
@@ -1189,7 +1088,7 @@ def transactionsample(
              returned. This is an optional variable which defaults
              to None.
     return_header : bool, optional, default=True
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -1215,7 +1114,7 @@ def transactionsample(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): transaction sample
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): transaction sample
     (raw) data in the AQS submission transaction format (RD)
     corresponding to the inputs provided.
 
@@ -1251,10 +1150,8 @@ def qa_annualpeferomanceeval(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return quality assurance performance evaluation data.
 
     Returned data is aggregated by site for a parameter code aggregated by matching input
@@ -1300,21 +1197,8 @@ def qa_annualpeferomanceeval(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date,optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -1336,7 +1220,7 @@ def qa_annualpeferomanceeval(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance
     performance evaluation data. for single monitoring site for the
     sitenum, countycode and stateFIPS requested for the time frame
     between bdate and edate.
@@ -1356,8 +1240,6 @@ def qa_annualpeferomanceeval(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:
@@ -1373,10 +1255,8 @@ def qa_annualperformanceevaltransaction(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return AQS submissions transaction format (RD) of annual performance evaluation data (raw).
 
     Returned data includes data pairs for QA - aggregated by site for a parameter code aggregated by matching
@@ -1422,21 +1302,8 @@ def qa_annualperformanceevaltransaction(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -1459,7 +1326,7 @@ def qa_annualperformanceevaltransaction(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance
     performance evaluation data. for single monitoring site for the
     sitenum, countycode and stateFIPS requested for the time frame
     between bdate and edate.
@@ -1479,8 +1346,6 @@ def qa_annualperformanceevaltransaction(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:
@@ -1499,7 +1364,7 @@ def quarterlysummary(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a DataFrame of quarterly data aggregated at the site level.
 
     Quarterly summary contains a DataFrame matching the input parameter,
@@ -1563,7 +1428,7 @@ def quarterlysummary(
              returned. This is an optional variable which defaults
              to None.
     return_header : bool, optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -1585,7 +1450,7 @@ def quarterlysummary(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quarterly summary statistics for
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quarterly summary statistics for
     the given parameter for a single countycode and stateFIPS combination.
 
     """
@@ -1620,10 +1485,8 @@ def qa_pep_audit(
     stateFIPS: str,
     countycode: str,
     sitenum: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of Performance Evaluation Program (PEP) audit data.
 
     Returned data is aggregated by parameter code, stateFIPS, countycode and site number for the time
@@ -1669,21 +1532,8 @@ def qa_pep_audit(
               a python character object which represents the 4 digit site
               number (with leading zeros) within the county and state
               being requested.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
-             If False (default) only returns data requested. If True returns a AQSAPI_v2 object.
+             If False (default) only returns data requested. If True returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -1706,7 +1556,7 @@ def qa_pep_audit(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance
     PEP audit data within a stateFIPS, countycode and sitenum
     for the time frame between bdate and edate.
 
@@ -1725,8 +1575,6 @@ def qa_pep_audit(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
     )
 
     if return_header:

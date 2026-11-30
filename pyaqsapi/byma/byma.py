@@ -4,8 +4,7 @@ from datetime import date
 
 from pandas import DataFrame
 
-import pyaqsapi.helperfunctions as helperfunctions
-from pyaqsapi.helperfunctions import AQSAPI_V2
+from pyaqsapi import helperfunctions as helperfunctions
 
 
 def qa_flowrateaudit(
@@ -16,7 +15,7 @@ def qa_flowrateaudit(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return Quality assurance flowrate audit data.
 
     Return a table containing flow rate audit data aggregated by parameter
@@ -52,7 +51,7 @@ def qa_flowrateaudit(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -70,7 +69,7 @@ def qa_flowrateaudit(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): flow rate audit data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): flow rate audit data for the
     requested MA_code.
 
     """
@@ -104,7 +103,7 @@ def qa_one_point_qc(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table one point QC check data aggregated by monitoring agency code (_by_MA).
 
     Parameters
@@ -137,7 +136,7 @@ def qa_one_point_qc(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -155,7 +154,7 @@ def qa_one_point_qc(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): flow rate audit data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): flow rate audit data for the
     requested MA_code.
 
     """
@@ -189,7 +188,7 @@ def qa_pep_audit(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of Performance Evaluation Program (PEP) audit data aggregated by monitoring agency code (_by_MA).
 
     Parameters
@@ -222,7 +221,7 @@ def qa_pep_audit(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -240,7 +239,7 @@ def qa_pep_audit(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance PEP audit data
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance PEP audit data
     for a monitoring agency.
 
     """
@@ -274,7 +273,7 @@ def qa_blanks(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of blank quality assurance data.
 
     Blanks are unexposed sample collection devices (e.g., filters) that are transported with the exposed sample devices
@@ -311,7 +310,7 @@ def qa_blanks(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -329,7 +328,7 @@ def qa_blanks(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object):  quality assurance blank sample
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object):  quality assurance blank sample
     data for all monitors within the input MA_code.
 
     """
@@ -363,7 +362,7 @@ def qa_collocated_assessments(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table of collocated assessment data aggregated by matching input parameter, and monitoring agency (MA) code.
 
     Parameters
@@ -396,7 +395,7 @@ def qa_collocated_assessments(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -414,7 +413,7 @@ def qa_collocated_assessments(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance collocated
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance collocated
     assessment data for monitors within a monitoring agency.
 
     """
@@ -448,7 +447,7 @@ def qa_flowrateverification(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return a table containing flow rate Verification data for a parameter code and monitoring agency (MA) code.
 
     Parameters
@@ -481,7 +480,7 @@ def qa_flowrateverification(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -499,7 +498,7 @@ def qa_flowrateverification(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): flow rate audit data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): flow rate audit data for the
     requested MA_code.
 
     """
@@ -533,7 +532,7 @@ def transactionsample(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return transactionsample data - aggregated by Monitoring agency (MA).
 
     Data is returned in the AQS Submission Transaction Format (RD) sample (raw) data for a
@@ -571,7 +570,7 @@ def transactionsample(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -589,7 +588,7 @@ def transactionsample(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): transaction sample (raw) data in
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): transaction sample (raw) data in
     the AQS submission transaction format (RD) corresponding to the inputs
     provided.
 
@@ -624,7 +623,7 @@ def qa_annualpeferomanceeval(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return quality assurance performance evaluation data - aggregated by Monitoring agency (MA) for a parameter code.
 
     Parameters
@@ -657,7 +656,7 @@ def qa_annualpeferomanceeval(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -675,7 +674,7 @@ def qa_annualpeferomanceeval(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance performance
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance performance
     evaluation data. for all monitoring sites for with the MA_code requested
     for the time frame between bdate and edate.
 
@@ -710,7 +709,7 @@ def qa_annualperformanceevaltransaction(
     cbdate: date | None = None,
     cedate: date | None = None,
     return_header: bool = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     """Return AQS submissions transaction format (RD) of the annual performance evaluation data (raw).
 
     Returned data includes data pairs for QA - aggregated by matching input parameter and MA_code provided.
@@ -745,7 +744,7 @@ def qa_annualperformanceevaltransaction(
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -763,7 +762,7 @@ def qa_annualperformanceevaltransaction(
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance performance
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance performance
     evaluation data in the AQS submissions transaction format (RD)for all sites
     matching the MA_code requested for the time frame between bdate and edate.
 

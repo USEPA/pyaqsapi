@@ -1,4 +1,4 @@
-.tox/
+.nox/
 .git
 .github/workflows/schemas/ #schemas to assist in writing github workflows
 .pytest_cache

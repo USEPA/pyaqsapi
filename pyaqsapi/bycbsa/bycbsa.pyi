@@ -2,9 +2,9 @@
 
 from datetime import date
 from pandas import DataFrame as DataFrame
-from pyaqsapi.helperfunctions import AQSAPI_V2 as AQSAPI_V2
+from pyaqsapi import helperfunctions as helperfunctions
 
-def monitors(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def monitors(parameter: str, bdate: date, edate: date, cbsa_code: str, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table of monitors.
 
     Return a table of monitors at all sites with the provided parameter,
@@ -27,22 +27,9 @@ def monitors(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: d
                a python character object which represents the 5 digit AQS Core
                Based Statistical Area code (the same as the census code, with
                leading zeros)
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be returned.
-             This is an optional variable which defaults to None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -63,11 +50,11 @@ def monitors(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: d
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quality assurance flow rate
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quality assurance flow rate
     verification data for monitors at a site.
 
     '''
-def sampledata(parameter: str, bdate: date, edate: date, cbsa_code: str, duration: str | None = None, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def sampledata(parameter: str, bdate: date, edate: date, cbsa_code: str, duration: str | None = None, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return sample data where the data is aggregated at the Core Based Statistical Area (cbsa) level.
 
     Parameters
@@ -110,7 +97,7 @@ def sampledata(parameter: str, bdate: date, edate: date, cbsa_code: str, duratio
                aqs_sampledurations() for a list of all available
                duration codes.
     return_header : If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -131,10 +118,11 @@ def sampledata(parameter: str, bdate: date, edate: date, cbsa_code: str, duratio
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): sample data for all monitors matching cbsa_code for the given parameter.
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): sample data for all monitors
+    matching cbsa_code for the given parameter.
 
     '''
-def annualsummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def annualsummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a DataFrame of annual data aggregated at the Core Based Statistical Area (cbsa) level.
 
     Annual summary contains a DataFrame matching the input parameter and
@@ -172,7 +160,7 @@ def annualsummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbda
              to None.
     return_header : bool, optional, default=False
                    If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -193,12 +181,12 @@ def annualsummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbda
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): a DataFrame or an
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): a DataFrame or an
     AQS_Data Mart_APIv2 object that containing annual summary data for the
     cbsa_code requested.
 
     '''
-def dailysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def dailysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a DataFrame of data aggregated by Core Based Statistical Area (cbsa).
 
     Daily summary contains a DataFrame matching the input parameter and
@@ -236,7 +224,7 @@ def dailysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdat
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -257,12 +245,12 @@ def dailysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdat
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): a DataFrame or an
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): a DataFrame or an
     AQS_Data Mart_APIv2 object that containing daily summary data for
     the cbsa_code requested.
 
     '''
-def quarterlysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+def quarterlysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return quarterly summary data aggregated by Core Based Statistical Area (cbsa_code).
 
     Notes
@@ -313,7 +301,7 @@ def quarterlysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, c
              to None.
     return_header : bool, optional, default=False
                     If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
+                    returns a helperfunctions.AQSAPI_V2 object.
 
     Examples
     --------
@@ -334,7 +322,7 @@ def quarterlysummary(parameter: str, bdate: date, edate: date, cbsa_code: str, c
 
     Returns
     -------
-    (pandas DataFrame or an AQSAPI_V2 object): quarterly summary statistics for
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): quarterly summary statistics for
     the given parameter for a all monitors with matching parameter and
     cbsa_code combination within the bdate - edate timeframe.
 

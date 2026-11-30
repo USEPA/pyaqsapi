@@ -27,5 +27,5 @@ dependencies:
   - sphinx
   - sphinx-rtd-theme
   - sphinxcontrib-bibtex
-  - tox
+  - nox
   - wheel

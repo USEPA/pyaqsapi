@@ -105,7 +105,7 @@ exclude_patterns = [
     "dev/",
     "build/",
     "dist/",
-    ".tox/",
+    ".nox/",
 ]
 
 # get rid of those duplicate label warnings when embedding a child rst file

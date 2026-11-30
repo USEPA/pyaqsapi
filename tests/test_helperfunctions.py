@@ -9,8 +9,9 @@ from sys import path
 
 import pytest
 from pandas import DataFrame
-from pyaqsapi.helperfunctions import aqs_credentials
+
 from pyaqsapi import metadatafunctions
+from pyaqsapi.helperfunctions import aqs_credentials
 
 
 @pytest.fixture

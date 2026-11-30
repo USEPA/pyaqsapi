@@ -16,9 +16,7 @@ def monitors(
     maxlat: str,
     minlon: str,
     maxlon: str,
-    cbdate: date | None = None,
-    cedate: date | None = None,
-    return_header: bool | None = False
+    return_header: bool | None = False,
 ) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
     """Return a DataFrame of monitor metadata aggregated by latitude/longitude bounding box (_by_box).
 
@@ -54,20 +52,6 @@ def monitors(
              of a geographic box. Decimal longitude with east begin positive.
              Only data west of this longitude will be returned. Note that -80
              is less than -70.
-    cbdate : datetime.date, optional
-             a python date object which represents a "beginning date of
-             last change" that indicates when the data was last updated.
-             cbdate is used to filter data based on the change date.
-             Only data that changed on or after this date will be
-             returned. This is an optional variable which defaults to
-                   None.
-    cedate : datetime.date, optional
-             a python date object which represents an "end date of last
-             change" that indicates when the data was last updated.
-             cedate is used to filter data based on the change date.
-             Only data that changed on or before this date will be
-             returned. This is an optional variable which defaults
-             to None.
     return_header : datetime.date, optional, default=False
                     If False (default) only returns data requested. If True
                     returns a AQSAPI_V2 object.
@@ -110,8 +94,6 @@ def monitors(
         minlon=minlon,
         maxlon=maxlon,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
         singlecall=True,
     )
 

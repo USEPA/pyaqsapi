@@ -24,8 +24,7 @@ mypy = "*"
 pylint = "*"
 pytest-pylint = "*"
 ruff = "*"
-#tox-conda = "*" # currently, tox-conda is incompatible with tox>=4.0
-tox = "*"
+nox = "*"
 
 [tests]
 pytest = "*"
