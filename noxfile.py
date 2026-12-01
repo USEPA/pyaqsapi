@@ -30,7 +30,7 @@ def tests(session):
 def format(session):
     """Format code using ruff."""
     session.conda_install("ruff", channel=["conda-forge", "conda-pypi"])
-    session.run("ruff", "format", ".", "--fix", "--diff")
+    session.run("ruff", "format", ".", "--check", "--diff")
 
 
 @nox.session(python=python_default_version, venv_backend="conda")
