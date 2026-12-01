@@ -30,7 +30,7 @@ def tests(session):
 def format(session):
     """Format code using ruff."""
     session.conda_install("ruff", channel=["conda-forge", "conda-pypi"])
-    session.run("ruff", "format", ".", "--fix")
+    session.run("ruff", "format", ".", "--fix", "--diff")
 
 
 @nox.session(python=python_default_version, venv_backend="conda")
@@ -43,7 +43,16 @@ def pyclean(session):
 @nox.session(python=python_default_version, venv_backend="conda")
 def docs(session):
     """Build pyaqsapi's documentation using sphinx."""
-    session.conda_install("sphinx", "sphinx-rtd-theme", "sphinxcontrib-bibtex", "numpydoc", channel=["conda-forge"])
+    session.conda_install(
+        "pandas",
+        "sphinx",
+        "ratelimit",
+        "sphinxcontrib-apidoc",
+        "sphinx-rtd-theme",
+        "sphinxcontrib-bibtex",
+        "numpydoc",
+        channel=["conda-forge"],
+    )
     session.chdir("docs")
     session.run("python", "-m", "sphinx", "-M", "clean", ".", "_build", "--jobs", "auto")
     session.run("sphinx-build", "-M", "html", ".", "_build", "--jobs", "auto")
