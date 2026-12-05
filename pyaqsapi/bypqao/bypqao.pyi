@@ -166,7 +166,7 @@ def qa_pep_audit(parameter: str, bdate: date, edate: date, pqao_code: str, cbdat
     for a Primary Quality Assurance Organization.
 
     '''
-def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
+def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table of blank quality assurance data.
 
     Blanks are unexposed sample collection devices (e.g., filters) that are transported with the
@@ -221,7 +221,7 @@ def qa_blanks(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate:
     for monitors within a pqao.
 
     '''
-def qa_collocated_assessments(parameter: str, bdate: date, edate: date, pqao_code: date, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
+def qa_collocated_assessments(parameter: str, bdate: date, edate: date, pqao_code: str, cbdate: date | None = None, cedate: date | None = None, return_header: bool | None = False) -> DataFrame | helperfunctions.AQSAPI_V2 | list[DataFrame] | None | list[helperfunctions.AQSAPI_V2]:
     '''Return a table of collocated assessment data.
 
       Returned data is aggregated by matching input parameter, and Primary Quality Assurance
