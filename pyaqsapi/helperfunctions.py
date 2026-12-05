@@ -202,7 +202,9 @@ class AQSAPI_V2:  # noqa: N801
         self._url = AQSresult_json["Header"][0]["url"]
         self._set_status_code(str(AQSresult.status_code))
         self._set_status(AQSresult_json["Header"][0]["status"])
-        self._set_numberofrows(AQSresult_json["Header"][0]["rows"])
+        # the isAvailable service sends no "rows" in its header (issue #76), so
+        # fall back to counting the rows of data returned
+        self._set_numberofrows(AQSresult_json["Header"][0].get("rows", len(AQSresult_json["Data"])))
         self._set_request_time(AQSresult_json["Header"][0]["request_time"])
         return
 
