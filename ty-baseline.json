@@ -1,0 +1,871 @@
+{
+  "version": 0,
+  "files": {
+    "pyaqsapi/bybox/bybox.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 44,
+        "endColumn": 57,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 44,
+        "endColumn": 57,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 44,
+        "endColumn": 57,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 44,
+        "endColumn": 57,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 44,
+        "endColumn": 57,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bycbsa/bycbsa.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bycounty/bycounty.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/byma/byma.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bypqao/bypqao.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bypqao/tests/test_bypqao.py": [
+      {
+        "rule": "unresolved-reference",
+        "startColumn": 4,
+        "endColumn": 19,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bysite/bysite.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bysite/tests/test_bysite.py": [
+      {
+        "rule": "unresolved-reference",
+        "startColumn": 4,
+        "endColumn": 19,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bystate/bystate.py": [
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 15,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 61,
+        "lineCount": 1
+      }
+    ],
+    "pyaqsapi/bystate/tests/test_bystate.py": [
+      {
+        "rule": "unresolved-reference",
+        "startColumn": 4,
+        "endColumn": 19,
+        "lineCount": 1
+      }
+    ]
+  }
+}

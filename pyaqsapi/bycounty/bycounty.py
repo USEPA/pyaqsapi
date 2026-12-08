@@ -86,8 +86,6 @@ def monitors(
         name1=None,
         name2=None,
         service=service,
-        cbdate=cbdate,
-        cedate=cedate,
         singlecall=True,
     )
 

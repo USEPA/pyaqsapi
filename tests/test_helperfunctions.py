@@ -3,6 +3,7 @@
 # pylint: disable=C0116
 # pylint: disable=E0401
 
+from importlib import import_module
 from os import environ
 from os.path import abspath, exists
 from sys import path
@@ -10,19 +11,20 @@ from sys import path
 import pytest
 from pandas import DataFrame
 
-from pyaqsapi import metadatafunctions
-from pyaqsapi.helperfunctions import aqs_credentials
+metadatafunctions = import_module(name="..metadatafunctions", package="pyaqsapi.metadatafunctions")
+helperfunctions = import_module(name="..helperfunctions", package="pyaqsapi.helperfunctions")
+aqs_credentials = getattr(helperfunctions, "aqs_credentials")
 
 
-@pytest.fixture
-def setuppyaqsapi(autouse=True):  # pylint: disable=W0613
+@pytest.fixture(autouse=True)
+def setuppyaqsapi() -> None:  # pylint: disable=W0613
     if exists("./dev/local.py"):
         # the following should only execute if the file ./dev/local.py exists
         # under the project root folder. This file should not exist on the git
         # repository or in the final package. local loads the AQS user
         # credentials for testing
         path.append(abspath("./dev"))
-        import local  # type: ignore[import-not-found]  # pylint: disable=C0415
+        import local  # type: ignore[import-not-found]  # ty: ignore[import-not-found]  # pylint: disable=C0415
 
         AQSuser, AQSkey = local.setuppyaqsapitest()
         aqs_credentials(username=AQSuser, key=AQSkey)
@@ -38,6 +40,6 @@ def setuppyaqsapi(autouse=True):  # pylint: disable=W0613
 
 # none of the other test functions use aqsremove_header, so we create a unit
 # test to make sure that
-def test_aqs_removeheader(setuppyaqsapi):  # pylint: disable=W0613
+def test_aqs_removeheader(setuppyaqsapi: None) -> None:  # pylint: disable=W0613
     returnvalue = metadatafunctions.aqs_knownissues(return_header=False)
     assert isinstance(returnvalue, DataFrame)

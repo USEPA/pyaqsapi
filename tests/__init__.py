@@ -1,1 +1,3 @@
-__all__ = None  # type: ignore
+"""pyaqsapi tests for functions imported from the root package."""
+
+__all__ = ()

@@ -5,6 +5,7 @@ from importlib import import_module
 from os import environ
 from os.path import abspath, exists
 from sys import path
+from warnings import warn
 
 import pytest
 
@@ -15,21 +16,26 @@ bybox = import_module(name="..bybox", package="pyaqsapi.bybox")
 helperfunctions = import_module(name="..helperfunctions", package="pyaqsapi.helperfunctions")
 
 
-@pytest.fixture
-def setuppyaqsapi_bybox(autouse=True):
+@pytest.fixture(autouse=True)
+def setuppyaqsapi_bybox() -> None:
     if exists("./dev/local.py"):
         # the following should only execute if the file ./dev/local.py exists
         # under the project root folder. This file should not exist on the git
         # repository or in the final package. local loads the AQS user
         # credentials for testing
         path.append(abspath("./dev/"))
-        import local  # type: ignore[import-not-found]
-
-        AQSuser, AQSkey = local.setuppyaqsapitest()
-        # aqs_credentials(username=AQSuser, key=AQSkey)
+        try:
+            import local  # type: ignore[import-not-found]  # ty: ignore[import-not-found]
+        except ImportError:
+            warn(
+                "unable to import ./dev/local.py in bycbsa/tests/setupaqsapi \
+                 setuppyaqsapi fixture"
+            )
+        AQSuser, AQSkey = local.setuppyaqsapitest()  # pyrefly: ignore[unbound-name]
     else:
         # get the credential information from environment variables if using
         # github actions
+        local = None
         AQSuser = environ.get("AQSuser")
         assert AQSuser is not None
         AQSkey = environ.get("AQSkey")
@@ -37,7 +43,7 @@ def setuppyaqsapi_bybox(autouse=True):
     helperfunctions.aqs_credentials(username=AQSuser, key=AQSkey)
 
 
-def test_sampledata_bybox(setuppyaqsapi_bybox):
+def test_sampledata_bybox() -> None:
     assert (
         bybox.sampledata(
             parameter="44201",
@@ -53,7 +59,7 @@ def test_sampledata_bybox(setuppyaqsapi_bybox):
     )
 
 
-def test_monitors_bybox(setuppyaqsapi_bybox):
+def test_monitors_bybox() -> None:
     assert (
         bybox.monitors(
             parameter="44201",
@@ -69,7 +75,7 @@ def test_monitors_bybox(setuppyaqsapi_bybox):
     )
 
 
-def test_annualsummary_bybox(setuppyaqsapi_bybox):
+def test_annualsummary_bybox() -> None:
     assert (
         bybox.annualsummary(
             parameter="44201",
@@ -85,7 +91,7 @@ def test_annualsummary_bybox(setuppyaqsapi_bybox):
     )
 
 
-def test_dailysummary_bybox(setuppyaqsapi_bybox):
+def test_dailysummary_bybox() -> None:
     assert (
         bybox.dailysummary(
             parameter="44201",
@@ -101,7 +107,7 @@ def test_dailysummary_bybox(setuppyaqsapi_bybox):
     )
 
 
-def test_quarterlysummary_bybox(setuppyaqsapi_bybox):
+def test_quarterlysummary_bybox() -> None:
     assert (
         bybox.quarterlysummary(
             parameter="44201",

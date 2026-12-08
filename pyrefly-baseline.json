@@ -1,0 +1,1782 @@
+{
+  "errors": [
+    {
+      "column": 16,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "path": "pyaqsapi/bybox/bybox.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycbsa/bycbsa.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bycounty/bycounty.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/byma/byma.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bypqao/bypqao.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unknown-name",
+      "concise_description": "Could not find name `helperfunctions`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bypqao/tests/test_bypqao.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bysite/bysite.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unknown-name",
+      "concise_description": "Could not find name `helperfunctions`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bysite/tests/test_bysite.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 16,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-return",
+      "concise_description": "Returned type `list[DataFrame | None]` is not assignable to declared return type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "pyaqsapi/bystate/bystate.py",
+      "name": "bad-argument-type",
+      "concise_description": "Argument `list[DataFrame | None]` is not assignable to parameter `aqsobject` with type `AQSAPI_V2 | DataFrame | list[AQSAPI_V2] | list[DataFrame] | None` in function `pyaqsapi.helperfunctions.aqs_removeheader`",
+      "severity": "error"
+    },
+    {
+      "column": 5,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unknown-name",
+      "concise_description": "Could not find name `helperfunctions`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "bad-index",
+      "concise_description": "Cannot index into `AQSAPI_V2`",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "unsupported-operation",
+      "concise_description": "`None` is not subscriptable",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "pyaqsapi/bystate/tests/test_bystate.py",
+      "name": "not-callable",
+      "concise_description": "Expected a callable, got `Series`",
+      "severity": "error"
+    },
+    {
+      "column": 21,
+      "path": "pyaqsapi/helperfunctions.pyi",
+      "name": "implicit-any-parameter",
+      "concise_description": "`__aqs` is missing an annotation for parameter `service`",
+      "severity": "error"
+    },
+    {
+      "column": 35,
+      "path": "pyaqsapi/helperfunctions.pyi",
+      "name": "implicit-any-parameter",
+      "concise_description": "`__aqs` is missing an annotation for parameter `aqsfilter`",
+      "severity": "error"
+    },
+    {
+      "column": 51,
+      "path": "pyaqsapi/helperfunctions.pyi",
+      "name": "implicit-any-parameter",
+      "concise_description": "`__aqs` is missing an annotation for parameter `variables`",
+      "severity": "error"
+    },
+    {
+      "column": 67,
+      "path": "pyaqsapi/helperfunctions.pyi",
+      "name": "implicit-any-parameter",
+      "concise_description": "`__aqs` is missing an annotation for parameter `AQS_user`",
+      "severity": "error"
+    },
+    {
+      "column": 82,
+      "path": "pyaqsapi/helperfunctions.pyi",
+      "name": "implicit-any-parameter",
+      "concise_description": "`__aqs` is missing an annotation for parameter `key`",
+      "severity": "error"
+    }
+  ]
+}

@@ -82,7 +82,7 @@ limit-inference-results=100
 
 # List of plugins (as comma separated values of python module names) to load,
 # usually to register additional checkers.
-load-plugins=
+load-plugins=pylint_pytest,pylint_per_file_ignores
 
 # Pickle collected data for later comparisons.
 persistent=yes
@@ -406,6 +406,10 @@ logging-modules=logging
 
 
 [MESSAGES CONTROL]
+per-file-ignores= [
+      "tests/*:C0116",
+      "test_*.py:C0116",
+      ]
 
 # Only show warnings with the listed confidence levels. Leave empty to show
 # all. Valid levels: HIGH, CONTROL_FLOW, INFERENCE, INFERENCE_FAILURE,

@@ -15,8 +15,8 @@ bycbsa = import_module(name="..bycbsa", package="pyaqsapi.bycbsa")
 helperfunctions = import_module(name="..helperfunctions", package="pyaqsapi.helperfunctions")
 
 
-@pytest.fixture
-def setuppyaqsapi_bycbsa(autouse=True):
+@pytest.fixture(autouse=True)
+def setuppyaqsapi_bycbsa() -> None:
     if exists("./dev/local.py"):
         # the following should only execute if the file ./dev/local.py exists
         # under the project root folder. This file should not exist on the git
@@ -24,11 +24,13 @@ def setuppyaqsapi_bycbsa(autouse=True):
         # credentials for testing
         path.append(abspath("./dev/"))
         try:
-            import local  # type: ignore[import-not-found]
+            import local  # type: ignore[import-not-found]  # ty: ignore[import-not-found]
         except ImportError:
-            warn("unable to import ./dev/local.py in bycbsa/tests/setupaqsapi \
-                 setuppyaqsapi fixture")
-        AQSuser, AQSkey = local.setuppyaqsapitest()
+            warn(
+                "unable to import ./dev/local.py in bycbsa/tests/setupaqsapi \
+                 setuppyaqsapi fixture"
+            )
+        AQSuser, AQSkey = local.setuppyaqsapitest()  # pyrefly: ignore[unbound-name]
     else:
         # get the credential information from environment variables if using
         # github actions
@@ -40,7 +42,7 @@ def setuppyaqsapi_bycbsa(autouse=True):
     helperfunctions.aqs_credentials(username=AQSuser, key=AQSkey)
 
 
-def test_monitors_bycbsa(setuppyaqsapi_bycbsa):
+def test_monitors_bycbsa() -> None:
     assert (
         bycbsa.monitors(
             parameter="42602",
@@ -53,7 +55,7 @@ def test_monitors_bycbsa(setuppyaqsapi_bycbsa):
     )
 
 
-def test_annualsummary_bycbsa(setuppyaqsapi_bycbsa):
+def test_annualsummary_bycbsa() -> None:
     assert (
         bycbsa.annualsummary(
             parameter="42602",
@@ -66,7 +68,7 @@ def test_annualsummary_bycbsa(setuppyaqsapi_bycbsa):
     )
 
 
-def test_dailysummary_bycbsa(setuppyaqsapi_bycbsa):
+def test_dailysummary_bycbsa() -> None:
     assert (
         bycbsa.dailysummary(
             parameter="42602",
@@ -79,7 +81,7 @@ def test_dailysummary_bycbsa(setuppyaqsapi_bycbsa):
     )
 
 
-def test_sampledata_bycbsa(setuppyaqsapi_bycbsa):
+def test_sampledata_bycbsa() -> None:
     assert (
         bycbsa.sampledata(
             parameter="42602",
@@ -92,7 +94,7 @@ def test_sampledata_bycbsa(setuppyaqsapi_bycbsa):
     )
 
 
-def test_quarterlysummary_bycbsa(setuppyaqsapi_bycbsa):
+def test_quarterlysummary_bycbsa() -> None:
     assert (
         bycbsa.quarterlysummary(
             parameter="42602",

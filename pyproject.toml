@@ -96,20 +96,6 @@ exclude_dirs = [".nox",
 # negative look ahead Regex to match directories that should _NOT_ be included.
 match_dir = "^(?!(tests|env|venv|.nox|build|.devcontainer|dev|dist|.git|.spyproject|.vscode|codeql-custom-queries-python|doc)).*"
 
-
-[tool.black]
-line-length = 125
-target-version = ['py311', 'py312', 'py313', 'py314', 'py315']
-exclude = '''
-/(
-    \.git
-  | _build
-  | build
-  | dist
-  | .nox
-)/
-'''
-
 [tool.ruff]
 respect-gitignore = true
 show-fixes = true
@@ -120,7 +106,7 @@ extend-exclude = [
     ".spyproject",
     ".github",
     ".vscode",
-    "*tests/*",
+    #"*tests/*",
     "dev/*",
     ".nox/*"
 ]
@@ -154,6 +140,9 @@ unfixable = []
 
 [tool.ruff.lint.per-file-ignores]
 "*.pyi" = ["I"]
+"tests/**" = ["D103", "D100"]
+"test_*.py" = ["D103", "D100"]
+"*_test.py" = ["D103", "D100"]
 
 [tool.ruff.analyze]
 direction = "Dependencies"
@@ -195,10 +184,8 @@ namespaces = true
 pyaqsapi = ["py.typed", "*.pyi", "*test*/"]
 
 [tool.mypy]
-warn_unused_configs = true
-follow_imports = "skip"
-ignore_missing_imports = true
-disable_error_code = ['import-untyped']
+warn_unused_configs = false
+ignore_missing_imports = false
 exclude_gitignore = true
 namespace_packages = true
 color_output = true
@@ -207,50 +194,8 @@ files = ["pyaqsapi"]
 exclude = [
   '(^|[\\/])tests([\\/]|$)',
   '(^|[\\/])dev([\\/]|$)',
-  '(^|[\\/])test_.*\\.py$',
+  #'(^|[\\/])test_.*\\.py$',
   'whitelist.py'
-]
-
-[tool.prospector]
-max-line-length = 125
-pylint.config_file = ".pylintrc"
-run = [
-    "ruff",
-    "pyflakes",
-    "mypy",
-    "pyroma",
-    "vulture",
-    "bandit",
-]
-ignore_paths = [
-    ".devcontainer",
-    ".git",
-    ".mypy_cache",
-    ".ruff_cache",
-    ".spyproject",
-    ".nox",
-    ".venv",
-    ".vscode",
-    "codeql-custom-queries-python",
-    "build",
-    "dev",
-    "dist",
-    "docs",
-    "htmlcov",
-    "pyaqsapi.egg-info",
-    "tests",
-    "pyaqsapi\bysite\tests",
-    "pyaqsapi\bycounty\tests",
-    "pyaqsapi\bystate\tests",
-    "pyaqsapi\bybma\tests",
-    "pyaqsapi\bypqao\tests",
-    "pyaqsapi\bycbsa\tests",
-    "pyaqsapi\bybox\tests"
-]
-ignore_patterns = [
-    "(^|[\\/])tests([\\/]|$)",
-    "(^|[\\/])test_.*\\.py$",
-    "(^|[\\/]).*_test\\.py$",
 ]
 
 [tool.vulture]
@@ -273,3 +218,35 @@ dev = [
     "pip-audit>=2.10.1",
     "pylint-pytest>=1.1.7",
 ]
+
+[tool.ty]
+baseline = "ty-baseline.json"
+
+[tool.ty.rules]
+redundant-condition = "ignore"
+not-callable = "ignore"
+# pyaqsapi functions often return `DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]`, ty does not understand
+# that in unit test files we are always returning lists so the return types are scriptable.
+not-subscriptable = "ignore"
+
+[tool.pyright]
+reportMissingTypeStubs = true
+reportMissingImports = true
+reportPossiblyUnboundVariable = true
+ignore = ["dev",
+          "*tests/**",
+          "**/test_*.py",
+          ".nox",
+          "whitelist.py",
+          "build",
+          "dist",
+          ]
+
+[tool.ty.src]
+exclude = ["whitelist.py"]  # ignore the vulture whitelist file
+
+[tool.pyrefly]
+project-includes = ["pyaqsapi"]
+project-excludes = ["**/whitelist.py"]
+preset = "strict"
+baseline = "pyrefly-baseline.json"

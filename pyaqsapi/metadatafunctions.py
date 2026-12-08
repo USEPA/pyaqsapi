@@ -6,32 +6,6 @@ from pyaqsapi import helperfunctions
 from pyaqsapi.helperfunctions import AQSAPI_V2
 
 
-def aqs_is_available(return_header: bool | None = False) -> AQSAPI_V2 | DataFrame:
-    """Return the status of the AQS API.
-
-    Parameters
-    ----------
-    return_header : If False (default) only returns data requested. If True
-                    returns a AQSAPI_v2 object.
-
-    Returns
-    -------
-    (pandas DataFrame or an AQSAPI_V2 object): Details the status of the
-    AQS API (The status information is located in the header).
-
-    """
-    service = "metaData"
-    aqsfilter = "isAvailable"
-    aqsresult = helperfunctions.AQSAPI_V2()
-    aqsresult._aqs_metadata_services(service=service, aqsfilter=aqsfilter)
-
-    if return_header:
-        return aqsresult
-    if not return_header:
-        # for the isAvailable service the information is stored in the data.
-        return aqsresult.get_data()
-
-
 def aqs_knownissues(return_header: bool | None = False) -> AQSAPI_V2 | DataFrame:
     """Return a table of any known issues with system functionality or the data.
 

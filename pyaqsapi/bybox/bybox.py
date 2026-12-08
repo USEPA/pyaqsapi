@@ -17,7 +17,7 @@ def monitors(
     minlon: str,
     maxlon: str,
     return_header: bool | None = False,
-) -> DataFrame | AQSAPI_V2 | list[DataFrame] | None | list[AQSAPI_V2]:
+) -> DataFrame | AQSAPI_V2 | list[DataFrame | AQSAPI_V2 | None] | None:
     """Return a DataFrame of monitor metadata aggregated by latitude/longitude bounding box (_by_box).
 
     Return a table of monitors and related metadata for sites with the provided
@@ -82,7 +82,7 @@ def monitors(
     service = "monitors"
     fun = "_aqs_services_by_box"
 
-    aqsresultlist = helperfunctions._aqsmultiyearcall(
+    aqsresultlist: list[DataFrame | AQSAPI_V2 | None] | None = helperfunctions._aqsmultiyearcall(
         fun=fun,
         parameter=parameter,
         bdate=bdate,
@@ -203,7 +203,7 @@ def sampledata(
     service = "sampleData"
     fun = "_aqs_services_by_box"
 
-    aqsresultlist = helperfunctions._aqsmultiyearcall(
+    aqsresultlist: list[DataFrame | AQSAPI_V2 | None] | None = helperfunctions._aqsmultiyearcall(
         fun=fun,
         parameter=parameter,
         bdate=bdate,

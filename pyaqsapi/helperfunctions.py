@@ -98,7 +98,7 @@ class AQSAPI_V2:  # noqa: N801
         """
         return str(self._request_time)
 
-    def get_numberofrows(self) -> int:
+    def get_numberofrows(self) -> int | None:
         """Retrieve the number of rows of data returned from the API call.
 
         This information can be used to track the amount of data requested.
@@ -108,7 +108,7 @@ class AQSAPI_V2:  # noqa: N801
         (int) An int representing the number of rows of data returned from the API call.
 
         """
-        return int(cast(int, self._numberofrows))
+        return self._numberofrows
 
     def get_data(self) -> DataFrame:
         """Return the Data portion of the AQSAPI_V2 instance.
@@ -266,7 +266,7 @@ class AQSAPI_V2:  # noqa: N801
         """
         self._status_code = status_code
 
-    def __handle_aqs_error(self, AQSresult: Response, variables: dict) -> Response:
+    def __handle_aqs_error(self, AQSresult: Response, variables: dict[str, Any]) -> Response:
         """Handle errors returned from the AQS API call.
 
         Parameters
@@ -1280,8 +1280,8 @@ def aqs_credentials(username: str | None = None, key: str | None = None) -> None
 
 
 def aqs_removeheader(
-    aqsobject: None | DataFrame | AQSAPI_V2 | list[DataFrame] | list[AQSAPI_V2],
-) -> DataFrame | AQSAPI_V2:
+    aqsobject: None | DataFrame | AQSAPI_V2 | list[DataFrame | AQSAPI_V2],
+) -> None | DataFrame:
     """Coerces a single AQS_Data_Mart_APIv2 instance or a list of AQS_Data_Mart_APIv2 instance into a single DataFrame.
 
     This function decouples the Data from the AQSAPI_v2 object and returns
@@ -1300,10 +1300,16 @@ def aqs_removeheader(
     object.
 
     """
-    aqsresult = DataFrame()
-    for _index, value in enumerate(aqsobject):  # type: ignore # pylint: disable=W0612 #
-        aqsresult = concat([aqsresult, value.get_data()], axis=0)  # type: ignore
-
+    if aqsobject is None:
+        return aqsobject
+    elif isinstance(aqsobject, DataFrame):
+        aqsresult: DataFrame = aqsobject
+    elif isinstance(aqsobject, AQSAPI_V2):
+        aqsresult = aqsobject.get_data()
+    else:
+        aqsresult = DataFrame()
+        for _index, value in enumerate(aqsobject):  # pylint: disable=W0612 #
+            aqsresult = concat([aqsresult, value.get_data()], axis=0)  # pyrefly: ignore[not-callable]
     return aqsresult
 
 
@@ -1315,7 +1321,7 @@ def _aqsmultiyearcall(  # pylint: disable=R0911
     service: str,
     singlecall: bool | None = False,
     **kwargs: Any,
-) -> list[DataFrame] | None:
+) -> list[DataFrame | AQSAPI_V2 | None] | None:
     """Make multiple calls to _aqs.
 
        This is a helper function, not to be used by end users. Used to perform multiple calls to the API on API calls which
@@ -1383,11 +1389,12 @@ def _aqsmultiyearcall(  # pylint: disable=R0911
     """
     aqsresult = AQSAPI_V2()  # ignore the variable not used warning.
 
+    bdatelist: list[date] = []
+    edatelist: list[date] = []
     if bdate > edate:
         # throw a warning if bdate > edate
         _warn("bdate > edate", UserWarning)
-        bdatelist = []
-        edatelist = []
+        pass  # do noting since both bdatelist and edatelist are already empty lists
     elif (bdate.year == edate.year) or singlecall:
         # create date lists of a single year of a single call
         edatelist = [edate]
@@ -1415,48 +1422,46 @@ def _aqsmultiyearcall(  # pylint: disable=R0911
     for k, v in kwargs.items():
         params.insert(0, k, v)
 
-    params = cast(
-        DataFrame,
-        params.reindex(
-            columns=[
-                "parameter",
-                "bdate",
-                "edate",
-                "stateFIPS",
-                "countycode",
-                "sitenum",
-                "MA_code",
-                "pqao_code",
-                "cbsa_code",
-                "minlat",
-                "maxlat",
-                "minlon",
-                "maxlon",
-                "service",
-                "duration",
-                "cbdate",
-                "cedate",
-            ]
-        ),
+    params = params.reindex(
+        columns=[
+            "parameter",
+            "bdate",
+            "edate",
+            "stateFIPS",
+            "countycode",
+            "sitenum",
+            "MA_code",
+            "pqao_code",
+            "cbsa_code",
+            "minlat",
+            "maxlat",
+            "minlon",
+            "maxlon",
+            "service",
+            "duration",
+            "cbdate",
+            "cedate",
+        ]
     )
+
     # Drop columns that are entirely NaN (never provided by caller).
     # Keep columns that have at least one non-NaN value across all rows.
     params = params.dropna(axis="columns", how="all")
-    params = [tuple(x) for x in params.values]  # type: ignore
+    params = [tuple(x) for x in params.values]
     match fun:
         case "_aqs_services_by_site":
-            return list(starmap(aqsresult._aqs_services_by_site, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_site, cast(Iterable[Any], params)))
         case "_aqs_services_by_county":
-            return list(starmap(aqsresult._aqs_services_by_county, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_county, cast(Iterable[Any], params)))
         case "_aqs_services_by_state":
-            return list(starmap(aqsresult._aqs_services_by_state, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_state, cast(Iterable[Any], params)))
         case "_aqs_services_by_MA":
-            return list(starmap(aqsresult._aqs_services_by_MA, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_MA, cast(Iterable[Any], params)))
         case "_aqs_services_by_pqao":
-            return list(starmap(aqsresult._aqs_services_by_pqao, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_pqao, cast(Iterable[Any], params)))
         case "_aqs_services_by_cbsa":
-            return list(starmap(aqsresult._aqs_services_by_cbsa, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_cbsa, cast(Iterable[Any], params)))
         case "_aqs_services_by_box":
-            return list(starmap(aqsresult._aqs_services_by_box, cast(Iterable[Any], params)))  # type: ignore
+            return list(starmap(aqsresult._aqs_services_by_box, cast(Iterable[Any], params)))
         case _:
-            raise NameError("invalid function sent to _aqsmultiyearcall")  # type: ignore
+            raise NameError("invalid function sent to _aqsmultiyearcall")

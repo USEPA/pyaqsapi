@@ -1,0 +1,13 @@
+diff --git a/pyaqsapi/__init__.py b/pyaqsapi/__init__.py
+index f5d17f18..c5351d07 100644
+--- a/pyaqsapi/__init__.py
++++ b/pyaqsapi/__init__.py
+@@ -26,7 +26,7 @@
+     aqs_sites_by_county,
+     aqs_states,
+ )
+-from .metadatafunctions import aqs_is_available, aqs_knownissues, aqs_revisionhistory  # type: ignore[assignment]  # noqa: F401
++from .metadatafunctions import aqs_knownissues, aqs_revisionhistory  # type: ignore[assignment]  # noqa: F401
+ from .setupfunctions import aqs_sign_up  # noqa: F401
+ 
+ __all__ = [

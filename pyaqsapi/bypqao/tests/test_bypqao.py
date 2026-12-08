@@ -1,39 +1,46 @@
 """Functions that aggregate data by pqao (By Primary Quality Assurance Organization)."""
 
 from datetime import date
+from importlib import import_module
 from os import environ
 from os.path import abspath, exists
 from sys import path
+from warnings import warn
 
 import pytest
 
-import pyaqsapi.bypqao as bypqao
-from pyaqsapi.helperfunctions import aqs_credentials
+bypqao = import_module(name="..bypqao", package="pyaqsapi.bypqao")
+helperfunctions = import_module(name="..helperfunctions", package="pyaqsapi.helperfunctions")
 
 
-@pytest.fixture
-def setuppyaqsapi(autouse=True):
+@pytest.fixture(autouse=True)
+def setuppyaqsapi_bypqao() -> None:
     if exists("./dev/local.py"):
         # the following should only execute if the file ./dev/local.py exists
         # under the project root folder. This file should not exist on the git
         # repository or in the final package. local loads the AQS user
         # credentials for testing
         path.append(abspath("./dev/"))
-        import local  # type: ignore[import-not-found]
-
-        AQSuser, AQSkey = local.setuppyaqsapitest()
-        aqs_credentials(username=AQSuser, key=AQSkey)
+        try:
+            import local  # type: ignore[import-not-found]  # ty: ignore[import-not-found]
+        except ImportError:
+            warn(
+                "unable to import ./dev/local.py in bycbsa/tests/setupaqsapi \
+                 setuppyaqsapi fixture"
+            )
+        AQSuser, AQSkey = local.setuppyaqsapitest()  # pyrefly: ignore[unbound-name]  # noqa: N806
     else:
         # get the credential information from environment variables if using
         # github actions
-        AQSuser = environ.get("AQSuser")
+        local = None
+        AQSuser = environ.get("AQSuser")  # noqa: N806
         assert AQSuser is not None
-        AQSkey = environ.get("AQSkey")
+        AQSkey = environ.get("AQSkey")  # noqa: N806
         assert AQSkey is not None
-        aqs_credentials(username=AQSuser, key=AQSkey)
+    helperfunctions.aqs_credentials(username=AQSuser, key=AQSkey)
 
 
-def test_qa_blanks_bypqao(setuppyaqsapi):
+def test_qa_blanks_bypqao() -> None:
     assert (
         bypqao.qa_blanks(
             parameter="88101",
@@ -46,7 +53,7 @@ def test_qa_blanks_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_collocated_assessments_bypqao(setuppyaqsapi):
+def test_qa_collocated_assessments_bypqao() -> None:
     assert (
         bypqao.qa_collocated_assessments(
             parameter="88101",
@@ -59,7 +66,7 @@ def test_qa_collocated_assessments_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_flowrateaudit_bypqao(setuppyaqsapi):
+def test_qa_flowrateaudit_bypqao() -> None:
     assert (
         bypqao.qa_flowrateaudit(
             parameter="88101",
@@ -72,7 +79,7 @@ def test_qa_flowrateaudit_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_flowrateverification_bypqao(setuppyaqsapi):
+def test_qa_flowrateverification_bypqao() -> None:
     assert (
         bypqao.qa_flowrateverification(
             parameter="88101",
@@ -85,7 +92,7 @@ def test_qa_flowrateverification_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_one_point_qc_bypqao(setuppyaqsapi):
+def test_qa_one_point_qc_bypqao() -> None:
     assert (
         bypqao.qa_one_point_qc(
             parameter="44201",
@@ -98,7 +105,7 @@ def test_qa_one_point_qc_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_pep_audit_bypqao(setuppyaqsapi):
+def test_qa_pep_audit_bypqao() -> None:
     assert (
         bypqao.qa_pep_audit(
             parameter="88101",
@@ -111,7 +118,7 @@ def test_qa_pep_audit_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_annualperformanceeval_bypqao(setuppyaqsapi):
+def test_qa_annualperformanceeval_bypqao() -> None:
     assert (
         bypqao.qa_annualperformanceeval(
             parameter="44201",
@@ -124,7 +131,7 @@ def test_qa_annualperformanceeval_bypqao(setuppyaqsapi):
     )
 
 
-def test_qa_annualperformanceevaltransaction_bypqao(setuppyaqsapi):
+def test_qa_annualperformanceevaltransaction_bypqao() -> None:
     assert (
         bypqao.qa_annualperformanceevaltransaction(
             parameter="44201",

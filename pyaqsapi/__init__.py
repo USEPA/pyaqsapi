@@ -26,7 +26,7 @@ from .listfunctions import (  # noqa: F401
     aqs_sites_by_county,
     aqs_states,
 )
-from .metadatafunctions import aqs_is_available, aqs_knownissues, aqs_revisionhistory  # type: ignore[assignment]  # noqa: F401
+from .metadatafunctions import aqs_knownissues, aqs_revisionhistory  # type: ignore[assignment]  # noqa: F401
 from .setupfunctions import aqs_sign_up  # noqa: F401
 
 __all__ = [

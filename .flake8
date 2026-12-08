@@ -1,0 +1,3 @@
+[flake8]
+max-line-length = 125
+extend-ignore = N806, N803
