@@ -39,7 +39,7 @@ this means that the key is stored in plain text and there are no attempts to
 encrypt Data Mart credentials as would be done for a username and password
 combination. The key that is supplied to use with Data Mart is not intended for
 authentication but only account monitoring. Each time pyaqsapi is loaded and
-before using any of it’s functions use the aqs_credentials function to enter in
+before using any of its functions use the aqs_credentials function to enter in
 the user credentials so that pyaqsapi can access the AQS Data Mart server.
 
 Both pyaqsapi and RAQSAPI use the US Environmental Protection Agency's Air

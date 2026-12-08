@@ -12,9 +12,9 @@ cffi==2.1.1
     # via cryptography
 charset-normalizer==3.5.3
     # via requests
-cryptography==50.0.2
+cryptography==51.0.1
     # via pyaqsapi (pyproject.toml)
-idna==3.20
+idna==3.21
     # via requests
 jaraco-classes==3.4.0
     # via keyring
