@@ -37,7 +37,7 @@ def ensure_conda_version(conda_min_version: tuple[int, ...] = (26, 10, 1)) -> No
 def delete_stubs() -> None:
     """Recursively delete all .pyi stub files in the project directory."""
     proj_dir: str = os.path.dirname(__file__)
-    exclude_dirs: set[str] = {'.nox', '.git'}
+    exclude_dirs: set[str] = {".nox", ".git"}
     count = 0
     for root, dirs, files in os.walk(proj_dir):
         dirs[:] = [d for d in dirs if d not in exclude_dirs]
