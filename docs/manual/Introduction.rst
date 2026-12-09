@@ -5,7 +5,7 @@ Introduction
 ============
 The pyaqsapi package for the python 3 programming environment allows a python 3
 programming environment to connect to and retrieve data from the United States
-Environmental Protection Agency’s (US EPA) Air Quality System (AQS) Data Mart
+Environmental Protection Agency's (US EPA) Air Quality System (AQS) Data Mart
 API v2 (Air Quality System) :cite:t:`AQSDataMartWelcome` interface directly.
 This package enables the data user to omit legacy challenges including coercing
 data from a JSON object to a usable python 3 object, retrieving multiple years

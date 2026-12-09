@@ -21,7 +21,7 @@ AQS DataMart Disclaimer
 ========================
 
 .. warning::
-    US EPA’s AQS Data Mart API V2 is currently in beta phase of development,
+    US EPA's AQS Data Mart API V2 is currently in beta phase of development,
     the API interface has not been finalized. This means that certain
     functionality of the API may change or be removed without notice. As a
     result, this package is also currently marked as beta and may also change

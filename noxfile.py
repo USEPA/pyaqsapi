@@ -2,7 +2,7 @@
 
 import os
 import re
-import subprocess
+from importlib.metadata import PackageNotFoundError, version
 
 import nox
 
@@ -16,15 +16,15 @@ python_supported_versions = ["3.11", "3.12", "3.13", "3.15"]
 
 
 def ensure_conda_version(conda_min_version: tuple[int, ...] = (26, 10, 1)) -> None:
-    """Verify the system conda binary meets the minimum version requirement."""
+    """Verify the Conda package meets the minimum version requirement."""
     try:
-        output = subprocess.check_output(["conda", "--version"], text=True).strip()
-    except (FileNotFoundError, subprocess.CalledProcessError) as exc:
-        raise RuntimeError("Conda CLI is not installed or not on PATH.") from exc
+        conda_version = version("conda")
+    except PackageNotFoundError as exc:
+        raise RuntimeError("Conda is not installed in the Python environment running Nox.") from exc
 
-    match = re.search(r"(\d+\.\d+\.\d+)", output)
+    match = re.search(r"(\d+\.\d+\.\d+)", conda_version)
     if not match:
-        raise RuntimeError(f"Could not parse Conda version from: {output!r}")
+        raise RuntimeError(f"Could not parse Conda version from: {conda_version!r}")
 
     current = tuple(int(part) for part in match.group(1).split("."))
     if current < conda_min_version:
@@ -261,7 +261,7 @@ def condainstall(session: nox.Session) -> None:
 
 
 @nox.session(
-    default=False,
+    default=True,
     python=python_default_version,
     venv_backend="conda",
     requires=["typecheck", "condainstall"],
@@ -269,7 +269,21 @@ def condainstall(session: nox.Session) -> None:
 )
 def stubgen(session: nox.Session) -> None:
     """Generate pyaqsapi stub files using mypy."""
-    session.conda_install("--strict-channel-priority", "mypy", channel="conda-forge")
+    session.conda_install(
+        "--strict-channel-priority",
+        "certifi",
+        "cryptography",
+        "mypy",
+        "nox",
+        "pandas",
+        "pandas-stubs",
+        "pyright",
+        "ratelimit",
+        "sphinx",
+        "types-requests",
+        "types-ratelimit",
+        channel=["conda-forge", "conda-pypi"],
+    )
     session.run("conda", "install", "--use-local", r"dist\noarch\pyaqsapi-1.0.2-py_0.conda")
     session.run("stubgen", "-p", "pyaqsapi", "--include-docstrings", "--include-private", "-o", ".")
     session.run("python", "dontlintpyifiles.py")

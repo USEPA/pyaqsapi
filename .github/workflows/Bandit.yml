@@ -29,8 +29,7 @@ jobs:
           bandit \
             --recursive . \
             --configfile pyproject.toml \
-            --format json \
-            --output bandit-results.json
+            --format screen
 
       - name: Fail if Bandit found issues
         if: steps.bandit.outcome == 'failure'

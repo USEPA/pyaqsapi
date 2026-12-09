@@ -59,4 +59,4 @@ These thirteen services are:
 
 Aggregate functions are named aqs.<aggregation>.<service>() where <service>
 is one of the 13 services listed above and <aggregation> is either
-"bysite“, ”bycounty“, ”bystate“, ”bybox“, ”bycbsa", "byma" or "bypqao".
+"bysite", "bycounty", "bystate", "bybox", "bycbsa", "byma" or "bypqao".

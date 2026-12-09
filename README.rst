@@ -67,7 +67,7 @@ AQS Data Mart Disclaimer
 ========================
 
 .. warning::
-    US EPA’s AQS Data Mart API V2 is currently in beta phase of development,
+    US EPA's AQS Data Mart API V2 is currently in beta phase of development,
     the API interface has not been finalized. This means that certain
     functionality of the API may change or be removed without notice. As a
     result, this package is also currently marked as beta and may also change
@@ -82,7 +82,7 @@ Introduction
 ============
 The ``pyaqsapi`` module for the python 3 programming environment allows a
 python 3 programming environment to connect to and retrieve data from the
-United States Environmental Protection Agency\’s (US EPA) Air Quality System
+United States Environmental Protection Agency\'s (US EPA) Air Quality System
 (AQS) Data Mart API v2 (Air Quality System) interface directly. This package
 enables the data user to omit legacy challenges including coercing data from a
 JSON object to a usable python 3 object, retrieving multiple years of data,
@@ -228,7 +228,7 @@ this means that the key is stored in plain text and there are no attempts to
 encrypt Data Mart credentials as would be done for a username and password
 combination. The key that is supplied to use with Data Mart is not intended for
 authentication but only account monitoring. Each time ``pyaqsapi`` is loaded and
-before using any of it’s functions use the ``aqs_credentials`` function to enter
+before using any of its functions use the ``aqs_credentials`` function to enter
 in the user credentials so that ``pyaqsapi`` can access the AQS Data Mart
 server.
 
