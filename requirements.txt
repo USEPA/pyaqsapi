@@ -14,7 +14,7 @@ charset-normalizer==3.5.3
     # via requests
 cryptography==51.0.1
     # via pyaqsapi (pyproject.toml)
-idna==3.21
+idna==3.22
     # via requests
 jaraco-classes==3.4.0
     # via keyring
