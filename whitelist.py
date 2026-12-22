@@ -1,3 +1,5 @@
+"""Vulture whitelist configuration for pyaqsapi. This file should not be used for any other purpose."""
+
 _.default_venv_backend  # unused attribute (noxfile.py:12)
 _.reuse_existing_virtualenvs  # unused attribute (noxfile.py:13)
 ensure_conda_version  # unused function (noxfile.py:18)

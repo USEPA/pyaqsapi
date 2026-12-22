@@ -157,7 +157,7 @@ def qa_flowrateaudit(
     requested stateFIPS and county combination.
 
     """
-    service = "qaOnePointQcRawData"
+    service = "qaFlowRateAudits"
     fun = "_aqs_services_by_county"
 
     aqsresultlist = helperfunctions._aqsmultiyearcall(

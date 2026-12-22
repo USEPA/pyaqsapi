@@ -73,7 +73,7 @@ def qa_flowrateaudit(
     requested MA_code.
 
     """
-    service = "qaOnePointQcRawData"
+    service = "qaFlowRateAudits"
     fun = "_aqs_services_by_MA"
 
     aqsresultlist = helperfunctions._aqsmultiyearcall(

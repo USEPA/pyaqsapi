@@ -11,8 +11,7 @@ os.environ["CONDA_SOLVER"] = "rattler"
 
 nox.options.default_venv_backend = "conda"
 nox.options.reuse_existing_virtualenvs = True
-python_default_version = "3.14"
-python_supported_versions = ["3.11", "3.12", "3.13", "3.15"]
+python_versions = ["3.11", "3.12", "3.14", "3.15"]
 
 
 def ensure_conda_version(conda_min_version: tuple[int, ...] = (26, 10, 1)) -> None:
@@ -50,7 +49,7 @@ def delete_stubs() -> None:
     print(f"Deleted {count} stub files")
 
 
-@nox.session(default=True, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=True, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def pyclean(session: nox.Session) -> None:
     """Run pyclean to remove old build artifacts."""
     session.conda_install("--strict-channel-priority", "pyclean", "nox", channel=["conda-forge"])
@@ -60,7 +59,7 @@ def pyclean(session: nox.Session) -> None:
 
 @nox.session(
     default=True,
-    python=python_default_version,
+    python=python_versions,
     venv_backend="conda",
     requires=["condainstall"],
     venv_params=["--solver=rattler"],
@@ -72,61 +71,35 @@ def tests(session: nox.Session) -> None:
         "certifi",
         "cryptography",
         "keyring",
+        "nox",
         "pandas",
+        "pylint",
         "pytest",
+        "pytest-cov",
+        "pytest-sugar",
+        "pytest-rerunfailures",
+        "pytest-pylint",
         "ratelimit",
         "requests",
-        "ruff",
-        "pylint",
-        "pytest-cov",
-        "pytest-ruff",
-        "pytest-sugar",
-        "pytest-rerunfailures",
-        "pytest-pylint",
         channel=["conda-forge", "conda-pypi"],
     )
+
+    # pytest-ruff imports Ruff as a Python module, which is only available from PyPI.
+    session.install("pytest-ruff", "ruff")
     # required to install the local conda package in this session before running pytest,
     # otherwise pytest will not find the pyaqsapi package and its modules
-    session.run("conda", "install", "--use-local", r"dist\noarch\pyaqsapi-1.0.2-py_0.conda")
-    session.run("pytest")
+    session.run("conda", "install", "--use-local", "dist/noarch/pyaqsapi-1.0.2-py_0.conda")
+    session.run("pytest", "-x", ".")
 
 
-@nox.session(
-    default=False,
-    python=python_supported_versions,
-    venv_backend="conda",
-    requires=["pyclean", "format", "condainstall"],
-    venv_params=["--solver=rattler"],
-)
-def test_versions(session: nox.Session) -> None:
-    """
-    Run unit tests across supported python versions with pytest.
-
-    (note: this will take a long time)
-    """
-    session.conda_install(
-        "--strict-channel-priority",
-        "pytest",
-        "ruff",
-        "pylint",
-        "pytest-cov",
-        "pytest-ruff",
-        "pytest-sugar",
-        "pytest-rerunfailures",
-        "pytest-pylint",
-        channel=["conda-forge", "conda-pypi"],
-    )
-    session.run("pytest")
-
-
-@nox.session(default=True, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=True, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def format(session: nox.Session) -> None:
     """Format code using ruff."""
     session.conda_install("--strict-channel-priority", "ruff", channel=["conda-forge", "conda-pypi"])
     session.run("ruff", "format", ".", "--check", "--diff")
 
 
-@nox.session(default=True, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=True, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def lint_ruff(session: nox.Session) -> None:
     """Lint code using ruff."""
     session.conda_install("--strict-channel-priority", "ruff", channel=["conda-forge"])
@@ -135,7 +108,7 @@ def lint_ruff(session: nox.Session) -> None:
 
 @nox.session(
     default=True,
-    python=python_default_version,
+    python=python_versions,
     venv_backend="conda",
     requires=["lint_ruff"],
     venv_params=["--solver=rattler"],
@@ -145,7 +118,7 @@ def lint(session: nox.Session) -> None:
     pass
 
 
-@nox.session(default=True, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=True, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def docs(session: nox.Session) -> None:
     """Build pyaqsapi's documentation using sphinx."""
     session.conda_install(
@@ -165,7 +138,7 @@ def docs(session: nox.Session) -> None:
     session.run("sphinx-build", "-M", "html", ".", "_build", "--jobs", "auto")
 
 
-@nox.session(default=False, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=False, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def typecheck_ty(session: nox.Session) -> None:
     """Typecheck the pyaqsapi project using ty."""
     session.conda_install(
@@ -184,7 +157,7 @@ def typecheck_ty(session: nox.Session) -> None:
     session.run("ty", "check")
 
 
-@nox.session(default=False, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=False, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def typecheck_pyrefly(session: nox.Session) -> None:
     """Typecheck the pyaqsapi project using pyrefly."""
     session.conda_install(
@@ -201,7 +174,7 @@ def typecheck_pyrefly(session: nox.Session) -> None:
     session.run("pyrefly", "check")
 
 
-@nox.session(default=False, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=False, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def typecheck_mypy(session: nox.Session) -> None:
     """Typecheck the pyaqsapi project using mypy."""
     session.conda_install(
@@ -216,7 +189,7 @@ def typecheck_mypy(session: nox.Session) -> None:
     session.run("mypy")
 
 
-@nox.session(default=False, python=python_default_version, venv_backend="conda", venv_params=["--solver=rattler"])
+@nox.session(default=False, python=python_versions, venv_backend="conda", venv_params=["--solver=rattler"])
 def typecheck_pyright(session: nox.Session) -> None:
     """Typecheck the pyaqsapi project using pyright."""
     session.conda_install(
@@ -233,7 +206,7 @@ def typecheck_pyright(session: nox.Session) -> None:
 
 @nox.session(
     default=False,
-    python=python_default_version,
+    python=python_versions,
     venv_backend="conda",
     venv_params=["--solver=rattler"],
 )
@@ -242,7 +215,7 @@ def typecheck(session: nox.Session) -> None:  # pylint: disable=W0613
     pass  # pylint: disable=W0107
 
 
-@nox.session(default=True, python=python_default_version, venv_backend="none", venv_params=["--solver=rattler"])
+@nox.session(default=True, python=python_versions, venv_backend="none", venv_params=["--solver=rattler"])
 def condabuild(session: nox.Session) -> None:
     """Build pyaqsapi with conda-build in the active Conda environment."""
     session.run("conda-build", "recipe", "--output-folder", "dist", "--no-anaconda-upload")
@@ -250,19 +223,19 @@ def condabuild(session: nox.Session) -> None:
 
 @nox.session(
     default=True,
-    python=python_default_version,
+    python=python_versions,
     venv_backend="conda",
     requires=["condabuild", "docs"],
     venv_params=["--solver=rattler"],
 )
 def condainstall(session: nox.Session) -> None:
     """Install the local conda pyaqsapi package using conda."""
-    session.run("conda", "install", "--use-local", r"dist\noarch\pyaqsapi-1.0.2-py_0.conda")
+    session.run("conda", "install", "--use-local", r"dist/noarch/pyaqsapi-1.0.2-py_0.conda")
 
 
 @nox.session(
     default=True,
-    python=python_default_version,
+    python=python_versions,
     venv_backend="conda",
     requires=["typecheck", "condainstall"],
     venv_params=["--solver=rattler"],
@@ -284,6 +257,6 @@ def stubgen(session: nox.Session) -> None:
         "types-ratelimit",
         channel=["conda-forge", "conda-pypi"],
     )
-    session.run("conda", "install", "--use-local", r"dist\noarch\pyaqsapi-1.0.2-py_0.conda")
+    session.run("conda", "install", "--use-local", r"dist/noarch/pyaqsapi-1.0.2-py_0.conda")
     session.run("stubgen", "-p", "pyaqsapi", "--include-docstrings", "--include-private", "-o", ".")
     session.run("python", "dontlintpyifiles.py")

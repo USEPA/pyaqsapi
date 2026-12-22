@@ -132,7 +132,7 @@ def qa_flowrateaudit(
             selected state.
 
     """
-    service = "qaOnePointQcRawData"
+    service = "qaFlowRateAudits"
     fun = "_aqs_services_by_state"
 
     aqsresultlist = helperfunctions._aqsmultiyearcall(

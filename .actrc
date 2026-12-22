@@ -1,3 +1,4 @@
 --container-architecture=linux/amd64
 -P ubuntu-latest=ghcr.io/catthehacker/ubuntu:act-latest
 -s ACT=true
+--secret-file dev/.secrets

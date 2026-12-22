@@ -71,7 +71,7 @@ def qa_flowrateaudit(
     requested pqao_code.
 
     """
-    service = "qaOnePointQcRawData"
+    service = "qaFlowRateAudits"
     fun = "_aqs_services_by_pqao"
 
     aqsresultlist = helperfunctions._aqsmultiyearcall(
