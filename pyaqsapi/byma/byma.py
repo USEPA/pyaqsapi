@@ -154,11 +154,11 @@ def qa_one_point_qc(
 
     Returns
     -------
-    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): flow rate audit data for the
+    (pandas DataFrame or an helperfunctions.AQSAPI_V2 object): one point QC data for the
     requested MA_code.
 
     """
-    service = "qaFlowRateAudits"
+    service = "qaOnePointQcRawData"
     fun = "_aqs_services_by_MA"
 
     aqsresultlist = helperfunctions._aqsmultiyearcall(
