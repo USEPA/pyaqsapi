@@ -1,8 +1,6 @@
 """pyaqsapi core functions."""
 
-from collections.abc import Iterable
 from datetime import date
-from itertools import starmap
 
 # from time import sleep __aqs_ratelimit() is deprecated, use ratelimit package instead
 from typing import Any, cast, no_type_check
@@ -1381,8 +1379,8 @@ def _aqsmultiyearcall(  # pylint: disable=R0911
 
     Returns
     -------
-    (list of itertools starmap objects): A list of itertools.starmap objects
-    that contain AQSAPI_V2 objects where each item in the list represents a
+    (list): A list of results
+    where each item in the list represents a
     single call to the AQS Datamart API. The aqs_removeheader function can
     be used to simplify the returned list into a single DataFrame.
 
@@ -1447,21 +1445,22 @@ def _aqsmultiyearcall(  # pylint: disable=R0911
     # Drop columns that are entirely NaN (never provided by caller).
     # Keep columns that have at least one non-NaN value across all rows.
     params = params.dropna(axis="columns", how="all")
-    params = [tuple(x) for x in params.values]
+    # Preserve parameter names when optional columns are absent.
+    records = params.to_dict(orient="records")
     match fun:
         case "_aqs_services_by_site":
-            return list(starmap(aqsresult._aqs_services_by_site, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_site(**record) for record in records]
         case "_aqs_services_by_county":
-            return list(starmap(aqsresult._aqs_services_by_county, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_county(**record) for record in records]
         case "_aqs_services_by_state":
-            return list(starmap(aqsresult._aqs_services_by_state, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_state(**record) for record in records]
         case "_aqs_services_by_MA":
-            return list(starmap(aqsresult._aqs_services_by_MA, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_MA(**record) for record in records]
         case "_aqs_services_by_pqao":
-            return list(starmap(aqsresult._aqs_services_by_pqao, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_pqao(**record) for record in records]
         case "_aqs_services_by_cbsa":
-            return list(starmap(aqsresult._aqs_services_by_cbsa, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_cbsa(**record) for record in records]
         case "_aqs_services_by_box":
-            return list(starmap(aqsresult._aqs_services_by_box, cast(Iterable[Any], params)))
+            return [aqsresult._aqs_services_by_box(**record) for record in records]
         case _:
             raise NameError("invalid function sent to _aqsmultiyearcall")
